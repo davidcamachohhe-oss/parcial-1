@@ -1,0 +1,17 @@
+========================================
+         INFORME DE ESTUDIANTE          
+========================================
+Nombre     : Luis Rodríguez
+Edad       : 22
+Nota 1     : 2.8
+Nota 2     : 3.0
+Nota 3     : 2.5
+----------------------------------------
+Promedio   : 2.77
+Estado     : REPROBADO
+========================================
+Generado por: CUN CORPORACIÓN UNIFICADA DE EDUCACIÓN SUPERIOR
+Fecha       : 10/09/2025 10:01
+----------------------------------------
+Este informe es confidencial y para uso académico.
+========================================

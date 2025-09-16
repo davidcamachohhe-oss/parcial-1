@@ -1,0 +1,22 @@
+# Dependencias para el Gestor de Datos y Correo en Python
+# Instalar con: pip install -r requirements.txt
+
+# NOTA: Este proyecto usa solo módulos estándar de Python
+# No se requieren dependencias adicionales
+
+# Módulos estándar utilizados:
+# - tkinter (interfaz gráfica)
+# - csv (manejo de archivos CSV)
+# - smtplib (envío de correos)
+# - imaplib (recepción de correos)
+# - email (manejo de mensajes)
+# - re (expresiones regulares)
+# - os (sistema operativo)
+# - datetime (fechas y horas)
+# - configparser (archivos de configuración)
+# - threading (hilos)
+# - pathlib (rutas de archivos)
+
+# Librerías opcionales (no requeridas para funcionamiento básico):
+# pandas>=1.3.0  # Para manejo avanzado de CSV
+# openpyxl>=3.0.0  # Para exportar a Excel
